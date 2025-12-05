@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "a998a4d3507e5aa42cff1a7d37b30bb937d36690dbb22a27cc50ba1b25166e80"
+            "sha256": "276eb8ac4ed4312edb6146d380802016aca62d5e90e90ad6000ae54e2f20b5cc"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -45,10 +45,12 @@
         },
         "urllib3": {
             "hashes": [
-                "sha256:2393a695cd12afedd0dcb26fe5d50d0cf248e5a66f75dbd89a3d4eb333a61af4",
-                "sha256:a637e5fae88995b256e3409dc4d52c2e2e0ba32c42a6365fee8bbd2238de3cfb"
+                "sha256:c90f7a39f716c572c4e3e58509581ebd83f9b59cced005b7db7ad2d22b0db99f",
+                "sha256:cb9bcef5a4b345d5da5d145dc3e30834f58e8018828cbc724d30b4cb7d4d49f1"
             ],
-            "version": "==1.24.3"
+            "index": "pypi",
+            "markers": "python_version >= '3.9'",
+            "version": "==2.6.0"
         }
     },
     "develop": {
